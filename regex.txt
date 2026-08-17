@@ -1,0 +1,21 @@
+\njan (lili )*(majuna )*[A-Z][a-z]*: / captures new line jan [] Elen: 
+
+
+replace dialogue elements:
+
+find:
+\\"(?=[a-z])
+replace: 
+#dialogue[
+
+find: 
+\\"(?!=[a-z])
+replace:
+]
+
+find the #dialogue that don't yet have a speaker
+find:
+#dialogue(?=\[)
+replace:
+#dialogue(speaker: "")
+
